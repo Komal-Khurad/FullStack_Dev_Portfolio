@@ -62,6 +62,7 @@ export const portfolioData = {
     location: "Remote / India (IST)",
     channels: {
       email: "komal.khurad96@gmail.com",
+      // linkedin: "https://www.linkedin.com/in/komal-khurad",
       linkedin: "https://www.linkedin.com/in/komal-khurad",
       github: "https://github.com/Komal-Khurad"
     }
